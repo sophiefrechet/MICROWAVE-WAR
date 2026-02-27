@@ -1,0 +1,23 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color:#000000;
+  
+}
+html{
+  overflow:hidden;
+  
+}
+
+body{
+  text-align:center;
+}
+canvas {
+  display: block;
+  margin:0 auto;
+  transform-origin:top left;
+  transform:scale(1);
+  position:absolute;
+  top:0px;
+  left:0px;
+}
